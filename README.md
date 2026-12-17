@@ -90,4 +90,24 @@ GitHub: https://github.com/muluhclintonawah-jpg
 
 ---
 
+## Dashboard Previews
+
+### Executive Overview
+![Executive Overview](screenshots/executive-overview.png)
+
+### Seller Performance
+![Seller Performance](screenshots/seller-performance.png)
+
+### Product & Revenue Intelligence
+![Product & Revenue Intelligence](screenshots/product-revenue.png)
+
+### Orders & Fulfilment
+![Orders & Fulfilment](screenshots/orders-fulfilment.png)
+
+### Insights & Recommendations
+![Insights & Recommendations](screenshots/insights-recommendations.png)
+
+
+---
+
 *Built as an independent demonstration of practical marketplace analytics and business intelligence.*
